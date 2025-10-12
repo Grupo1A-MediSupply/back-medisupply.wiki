@@ -210,22 +210,12 @@ jobs:
         run: ./scripts/deploy_canary.sh "v${VERSION}"
 ```
 
-> Para microservicios, usar **matrices** por carpeta de servicio y **contract tests** (Pact Broker) entre productor y consumidor.
 
 ---
 
-## 11) Base de datos y compatibilidad
 
-- **Regla de oro**: cambios de esquema **compatibles hacia atrás** (additive) durante al menos 1 ciclo de release.
-- Estrategia **expand → migrate → contract**:
-  1) Expand: agregar columnas/índices/tablas nuevas.  
-  2) Migrar: poblar datos y cambiar aplicación para usarlas.  
-  3) Contract: eliminar columnas/paths antiguos cuando todas las versiones estén actualizadas.  
-- Migraciones con **timestamp** y **idempotentes**; usar **feature flags** para activar nuevas rutas.
 
----
-
-## 12) Monorepo vs Multi-repo
+## 11) Monorepo vs Multi-repo
 
 - **Monorepo** (ej. `medisupply/platf`): coordinación fácil, refactors globales; CI más complejo (cambiar a **nx/lerna/turborepo**, cacheo).  
 - **Multi-repo** (ej. `medisupply-svc-inventory`, `medisupply-svc-pricing`): aislamiento claro, releases independientes; sincronizar contratos con **Pact** y **versionado de API**.
@@ -234,7 +224,7 @@ jobs:
 
 ---
 
-## 13) Manejo de dependencias y contratos
+## 12) Manejo de dependencias y contratos
 
 - API públicas con **versionado** (`/v1`, `/v2`).  
 - **OpenAPI** generado y validado en CI.  
@@ -243,25 +233,19 @@ jobs:
 
 ---
 
-## 14) Observabilidad y SLOs como gates
 
-- **Gates de release** conectados a métricas: error rate, p95, saturación, costos por transacción.  
-- Release se **frena** si SLOs no se cumplen en canary.
-- **Post‑release checks** (30–60 min) antes de promover 100%.
 
----
+## 13) Roles y responsabilidades
 
-## 15) Roles y responsabilidades
-
-- **Dev**: código + pruebas + PR + telemetría.  
-- **Reviewer**: calidad, seguridad, arquitectura (ADR).  
+- **Dev**: código + pruebas + PR  
+- **Reviewer**: calidad.  
 - **Release Manager**: coordina `release/*`, versionado, ventanas de cambio.  
-- **SRE/DevOps**: pipelines, infraestructura, seguridad, observabilidad.  
-- **PO/QA**: criterios de aceptación y UAT en `staging`.
+- **SRE/DevOps**: pipelines, infraestructura  
+- **PO/QA**: criterios de aceptación 
 
 ---
 
-## 16) Playbooks rápidos
+## 14) Playbooks rápidos
 
 **Crear feature**  
 ```bash
@@ -292,24 +276,9 @@ git checkout -b hotfix/1.9.1-fix-stock
 # commits + PR a main y a develop
 ```
 
----
 
-## 17) ADRs y cambios arquitectónicos
 
-- Cada decisión relevante queda en `docs/adr/NNN-titulo.md` (plantilla Michael Nygard).  
-- PRs que afecten arquitectura deben enlazar **ADR** y evidencias de pruebas.
-
----
-
-## 18) Seguridad
-
-- **Branches protegidas**, **secret scanning**, **Dependabot**, **SAST/DAST**, **firma de artefactos** (Sigstore/Cosign).  
-- Políticas de **least privilege** para tokens/roles en CI/CD.  
-- Escaneo de licencias (GPL/AGPL) antes de release.
-
----
-
-## 19) Tablas rápidas
+## 15) Tablas rápidas
 
 ### Estados por rama
 | Rama         | Deploy | Entorno    | Tipo de cambios permitidos                         |
