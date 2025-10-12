@@ -184,21 +184,9 @@ jobs:
         run: ./scripts/deploy_canary.sh "v${VERSION}"
 ```
 
-
 ---
 
-
-
-## 11) Monorepo vs Multi-repo
-
-- **Monorepo** (ej. `medisupply/platf`): coordinación fácil, refactors globales; CI más complejo (cambiar a **nx/lerna/turborepo**, cacheo).  
-- **Multi-repo** (ej. `medisupply-svc-inventory`, `medisupply-svc-pricing`): aislamiento claro, releases independientes; sincronizar contratos con **Pact** y **versionado de API**.
-
-> En ambos: **misma convención de ramas, commits, PRs y tags**.
-
----
-
-## 12) Manejo de dependencias y contratos
+## 11) Manejo de dependencias y contratos
 
 - API públicas con **versionado** (`/v1`, `/v2`).  
 - **OpenAPI** generado y validado en CI.  
@@ -209,7 +197,7 @@ jobs:
 
 
 
-## 13) Roles y responsabilidades
+## 12) Roles y responsabilidades
 
 - **Dev**: código + pruebas + PR  
 - **Reviewer**: calidad.  
@@ -219,7 +207,7 @@ jobs:
 
 ---
 
-## 14) Playbooks rápidos
+## 13) Playbooks rápidos
 
 **Crear feature**  
 ```bash
@@ -252,7 +240,7 @@ git checkout -b hotfix/1.9.1-fix-stock
 
 
 
-## 15) Tablas rápidas
+## 14) Tablas rápidas
 
 ### Estados por rama
 | Rama         | Deploy | Entorno    | Tipo de cambios permitidos                         |
