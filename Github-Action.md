@@ -152,28 +152,6 @@
               └─────────────┘
 ```
 
-## 🔧 Configuración
-
-### Archivos Necesarios
-
-✅ `.github/workflows/tests.yml`  
-✅ `.github/workflows/ci-cd.yml`  
-✅ `.github/workflows/pr-tests.yml`  
-✅ `.github/workflows/nightly-tests.yml`  
-✅ `.github/workflows/badges.yml`  
-✅ `microservices/pytest.ini`  
-✅ `microservices/requirements-test.txt`  
-✅ `microservices/verify_structure.py`  
-
-### Secrets Opcionales
-
-En GitHub: Settings → Secrets and variables → Actions
-
-- `CODECOV_TOKEN` - Para Codecov.io (opcional)
-- `SLACK_WEBHOOK` - Para notificaciones (opcional)
-- `DOCKER_REGISTRY_TOKEN` - Para registries privados (opcional)
-
-## 🚀 Activar el Pipeline
 
 ### Paso 1: Commit los workflows
 
@@ -221,23 +199,6 @@ Una vez que hagas push, verás:
 Total: ~5 minutos ⚡
 ```
 
-## 🎨 Badges Disponibles
-
-Agrega estos badges a tu `README.md` principal:
-
-```markdown
-# Tu Proyecto
-
-![Tests](https://github.com/USUARIO/REPO/actions/workflows/tests.yml/badge.svg)
-![CI/CD](https://github.com/USUARIO/REPO/actions/workflows/ci-cd.yml/badge.svg)
-![Coverage](https://codecov.io/gh/USUARIO/REPO/branch/main/graph/badge.svg)
-![Python](https://img.shields.io/badge/python-3.11%20|%203.12-blue)
-![Architecture](https://img.shields.io/badge/architecture-hexagonal-green)
-![CQRS](https://img.shields.io/badge/pattern-CQRS-orange)
-![Tests](https://img.shields.io/badge/tests-67%20passing-brightgreen)
-```
-
-## 💡 Tips
 
 ### Ejecutar Workflow Manualmente
 
@@ -286,7 +247,7 @@ Si todo pasa localmente, pasará en el CI/CD ✅
 
 ## 🎉 Resultado Final
 
-Tienes un **pipeline de CI/CD completo** que:
+Un **pipeline de CI/CD completo** que:
 
 ✅ Ejecuta 67 tests unitarios automáticamente  
 ✅ Verifica arquitectura hexagonal  
