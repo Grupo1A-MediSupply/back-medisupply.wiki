@@ -19,7 +19,6 @@ MediSupply adopta **GitFlow** con ligeros ajustes para microservicios y BFFs:
 - **Versionado**: **SemVer** `MAJOR.MINOR.PATCH` (ej. `1.7.3`).  
 - **Entornos**: `dev` (preview por branch), `staging` (desde `develop`/`release`), `prod` (tags en `main`).
 
-> Nota: En **multi-repo** (microservicios separados) se usa el mismo patrón; en **monorepo** se agregan carpetas `/services/<svc>/` y flujos por matriz en CI.
 
 ---
 
