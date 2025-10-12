@@ -329,14 +329,4 @@ git checkout -b hotfix/1.9.1-fix-stock
 
 ---
 
-## 20) FAQ
-
-- **¿Podemos desplegar una feature directamente?** Solo a **preview**; a `staging` pasa por `develop` o `release` y a `prod` por `main` taggeada.  
-- **¿Y si varios servicios deben coordinarse?** Usar `release/*` sincronizadas y **banderas** para activación escalonada.  
-- **¿Se permiten merges directos a `main`?** No, excepto emergencias controladas (hotfix con PR + revisiones mínimas).
-
----
-
-**Fin.**  
-Mantener este documento en `docs/gitflow.md` y actualizar junto con cada cambio en pipelines/roles.
 
