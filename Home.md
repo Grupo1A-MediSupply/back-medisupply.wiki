@@ -124,41 +124,16 @@ flowchart LR
 ## 8) Políticas de PR y protección de ramas
 
 - `main` y `develop` **protegidas**: no permiten push directo.
-- **Revisiones mínimas**: 2 revisores para core; 1 para servicios satélite.
+- **Revisiones mínimas**: 1 revisor; 
 - **Checks obligatorios**: build, unit, coverage ≥ 80%, **SAST**, **license scan**, **Pact**, **DAST** (según repo/servicio).
-- **Tamaños de PR**: ≤ 400 loc; si supera, dividir por HU.
-- **Auto‑merge** habilitado solo si **todos** los checks y revisiones están aprobados.
-- **Firma de commits** (GPG) en repos sensibles (PCI/PII).
 
 ---
 
 ## 9) Checklist de PR (plantilla)
 
 - [ ] Issue/HU referenciada (`MS-###`).
-- [ ] Alcance claro y **sin breaking changes** por defecto.
+- [ ] Alcance claro 
 - [ ] Unit tests + contract tests + mocks actualizados.
-- [ ] Migraciones DB **compatibles** y script de rollback.
-- [ ] Feature flags/toggles incluidos (si aplica).
-- [ ] Telemetría: logs estructurados, métricas y spans.
-- [ ] Documentación (README/ADR/CHANGELOG).
-- [ ] Validación local con `docker-compose up` o `make test`.
-
-**Plantilla sugerida** (`.github/pull_request_template.md`):
-```md
-## ¿Qué cambia?
--
-
-## ¿Cómo se probó?
--
-
-## Riesgos / Rollback
--
-
-## Métricas/Observabilidad
--
-
-Closes MS-###
-```
 
 ---
 
