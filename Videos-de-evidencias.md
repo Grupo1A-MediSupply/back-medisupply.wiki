@@ -1,1 +1,1 @@
-* [Semana 1](url)
+* [Semana 1](https://voicethread.com/myvoice/thread/31772297)
