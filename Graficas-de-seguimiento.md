@@ -1,3 +1,3 @@
-* [Burndown chart](https://dev.azure.com/devblandon/MediSupply-Grupo1A/_sprints/analytics/MediSupply-Grupo1A%20Team/MediSupply-Grupo1A/Sprint%201)
+* [Burndown chart](https://uniandes-my.sharepoint.com/:x:/r/personal/jd_paezj1_uniandes_edu_co/Documents/[Burndown-Chart-Sprint-1.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/jd_paezj1_uniandes_edu_co/Documents/Burndown-Chart-Sprint-1.xlsx?d=wa8d1bb042faa4557aa87a8d8864ffcd8&csf=1&web=1&e=g8bahG)?d=wa8d1bb042faa4557aa87a8d8864ffcd8&csf=1&web=1&e=g8bahG)
 * [Velocity chart](https://uniandes-my.sharepoint.com/:x:/r/personal/jd_paezj1_uniandes_edu_co/Documents/Velocity%20chart.xlsx?d=w99a5471f9f3e4c2286e7cd660e04e14b&csf=1&web=1&e=hffQq0)
 * [Business Value chart](https://uniandes-my.sharepoint.com/:x:/r/personal/jd_paezj1_uniandes_edu_co/Documents/Business%20chart.xlsx?d=w9b96134105854870803d978114278a0b&csf=1&web=1&e=bq7vUi)
