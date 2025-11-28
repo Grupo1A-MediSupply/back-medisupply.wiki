@@ -5,6 +5,9 @@
 * [Semana 5](https://voicethread.com/myvoice/thread/31891297/180578252)
 * [Semana 6](https://voicethread.com/myvoice/thread/31923403/180812693)
 * [Semana 7](https://voicethread.com/myvoice/thread/31953557/181039030)
+* [Semana 8](https://voicethread.com/myvoice/thread/31966192/181141601)
+
+
 
 
 
